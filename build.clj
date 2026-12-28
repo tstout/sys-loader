@@ -13,14 +13,8 @@
 (defn clean [_]
   (b/delete {:path "target"}))
 
-(defn compile [_]
-  (b/javac {:src-dirs   ["java"]
-            :class-dir  class-dir
-            :basis      basis
-            :javac-opts ["-source" "11" "-target" "11"]}))
-
 (defn jar [_]
-  (compile nil)
+  (b/delete {:path class-dir})
   (b/write-pom {:class-dir class-dir
                 :lib lib
                 :version version
