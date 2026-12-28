@@ -3,7 +3,7 @@
   com.github.tstout/sys-loader
     {:git/url "https://github.com/tstout/sys-loader"
      :git/tag "v1.1.14"
-     :git/sha "fc309db"}
+     :git/sha "4dc9dae"}
 ```
 
 # Overview
