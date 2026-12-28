@@ -83,8 +83,4 @@ clojure -J-Dsys-loader.application-name=my-app -M:sys-loader
 ## Database Migrations (forward only)
 TODO add more info about this
 
-## Building/Running
-Run the application with `clojure -M:sys-loader`. It starts the H2 server and PREPL listener and is expected to remain running until stopped (for example, with Ctrl-C).
-
-Database logging is configured programmatically in Clojure after the H2 database and logging-table migrations are initialized. No Java compilation or `clojure -X:deps prep` step is required.
 
