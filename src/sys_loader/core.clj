@@ -4,9 +4,7 @@
             [clojure.java.io :as io]
             [clojure.edn :as edn]
             [sys-loader.bootstrap :refer [sys-state]])
-  (:import [java.time Instant Duration]
-           #_[com.github.tstout.sysloader H2ConnFactory
-              H2ConnFactory$Singleton])
+  (:import [java.time Instant Duration])
   (:gen-class))
 
 (def version-str
@@ -48,8 +46,6 @@
   (-main [])
   (get-time :foo)
   (get-time :bar)
-
-  ;;H2ConnFactory$Singleton
 
   (ns-publics (find-ns 'sys-loader.module))
 
